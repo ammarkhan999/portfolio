@@ -1,1 +1,1 @@
-git commit -m "Ammar is fucky"
+Ammar is a good boy
